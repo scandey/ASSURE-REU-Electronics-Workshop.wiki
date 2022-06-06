@@ -10,7 +10,7 @@ But today we're going to be using much smaller balloons to study pressure, humid
 
 <img src="uploads/94f595b2eebdd0edf0a146e030a629e3/Image_from_iOS__1_.jpg" alt="Foil balloon in the shape of a unicorn" width=200>
 
-In the process of getting to an actual scientific instrument for our balloon flight this afternoon, we'll learn about how electronics are tested and developed using a microcontroller and sensors. 
+In the process of getting to an actual scientific instrument for our balloon flight this afternoon, we'll learn about how electronics are tested and developed using a microcontroller and sensors. We're going to start off in pairs and then recombine groups for the actual balloon testing later. 
 
 ## Microcontroller basics
 
@@ -49,3 +49,10 @@ While developing anything electronic, it is really handy to be able to debug it.
 
 If we pretend there is an issue with the microcontroller we're going to use for our balloon, the first place to look is always "is it on". To check that, we'll measure the voltage between the USB input power pin and the ground pin using the multimeter. We'll then also plug in the battery and look at the voltage between the battery input power pin and the ground pin. 
 
+`insert image of RP2040 feather with relevant pins labeled here`
+
+Turn on your multimeter by pressing the power button if it exists or just turn the knob to indicate V with a straight line over it for DC voltage measuring. The black probe is the "common" which is compared to the red probe's voltage to get the voltage on the screen. We have a variety of multimeters at the lab, so the system for setting up the measurement may vary slightly.
+
+Gently touch the black probe to the GND pin on the RP2040 and touch the red probe to the USB pin. Hopefully, you should measure 5V on the multimeter. If that worked, go ahead and gently plug in the battery to the connector on the side of the RP2040 board (it only fits in one way). If you measure the BAT pin relative to the GND pin, you'll get something between 2V and 4V. That value will probably vary between pairs because each battery is slightly different. Also note that the voltage on the battery will increase as it charges via the USB cable. 
+
+Once we are sure that the microcontroller is functioning, we'll take a look at the signals it is producing with the oscilloscope. The "scope" has a lot more settings, so we'll take a second to go through them together. Once again, we have a variety of scopes so ask if something doesn't match up.
