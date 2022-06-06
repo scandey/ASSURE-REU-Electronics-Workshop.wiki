@@ -1,6 +1,6 @@
 ## ASSURE 2022 Electronics Workshop
 Over the next couple of hours we'll explore:
-- How to measure instanteous voltages with multimeter
+- How to measure instantaneous voltages with multimeter
 - How to measure voltage waveforms with oscilloscopes
 - How to program a microcontroller (RP24040) in CircuitPython
 - How to get data from sensors attached to the microcontroller
