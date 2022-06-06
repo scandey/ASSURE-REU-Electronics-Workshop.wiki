@@ -11,3 +11,5 @@ or high altitude balloons
 Today we're going to be using much smaller balloons to study pressure, humidity, and temperature in the air just above the lab.
 
 ![Foil balloon in shape of unicorn](uploads/94f595b2eebdd0edf0a146e030a629e3/Image_from_iOS__1_.jpg)
+
+In the process of getting to an actual scientific instrument for our balloon flight this afternoon, we'll learn about how electronics are tested and developed using a microcontroller and sensors. 
