@@ -1,6 +1,5 @@
 ## ASSURE 2022 Electronics Workshop
 Over the next couple of hours we'll explore:
-- How to safely interact with electronics at the lab
 - How to measure instanteous voltages with multimeter
 - How to measure voltage waveforms with oscilloscopes
 - How to program a microcontroller (RP24040) in CircuitPython
