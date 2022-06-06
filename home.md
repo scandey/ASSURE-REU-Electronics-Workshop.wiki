@@ -9,15 +9,19 @@ Over the next couple of hours we'll explore:
 
 ## Approximate Schedule
 
-### 2:00pm - 2:10pm
-- Introduction of workshop
-- Balloon project
+### 2:00pm - 2:50pm
+[Intro document](Introduction to the workshop)
 
-### 2:10pm - 2:50pm
+- Introduction of workshop
+- Blinky on microcontroller
 - Digital Voltmeters, probe 3.3V and GND, probe Bat and GND
 - Oscilloscope, probe digital outputs of RP2040 set to various square waves
 
+Bonus content: [Protecting electronics](Protecting electronics at the lab)
+
 ### 3pm - 4:10pm: 
+[Microcontroller guide](Getting started with RP2040)
+
 - Introduction to microcontrollers, specifically RP2040
 - CircuitPython via the Mu editor, differences from Python (Loops!)
 - Blink LED from scratch
@@ -25,6 +29,8 @@ Over the next couple of hours we'll explore:
 - Try out accelerometer sensor and print out data to show changes
 
 ### 4:20pm - 5pm:
+[Balloon experiment guide](Building the balloon experiment)
+
 - Assemble balloon payloads, inflate balloons, mark string
 - Take balloons outside and test! 
 - Obtain measurements at different heights and during different motions of the balloon
