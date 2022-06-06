@@ -1,4 +1,4 @@
-I won't discuss this in detail, but if you're curious about the world of hardware development: 
+I won't discuss this in detail, but if you come across hardware in the lab: 
 
 ### Hardware words that I wish I had been taught when I joined the lab
 
