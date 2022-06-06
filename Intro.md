@@ -55,8 +55,13 @@ Turn on your multimeter by pressing the power button if it exists or just turn t
 
 Gently touch the black probe to the GND pin on the RP2040 and touch the red probe to the USB pin. Hopefully, you should measure 5V on the multimeter. If that worked, go ahead and gently plug in the battery to the connector on the side of the RP2040 board (it only fits in one way). If you measure the BAT pin relative to the GND pin, you'll get something between 2V and 4V. That value will probably vary between pairs because each battery is slightly different. Also note that the voltage on the battery will increase as it charges via the USB cable. 
 
+![Oscilloscope wide image](uploads/29d427cb93b2540878b85ac21c314b14/Picture1.jpg)![Oscilloscope focused image with labeled knobs](uploads/3907fdc438e4862386feb2c3b31e1d67/Picture2.png)
+
 Once we are sure that the microcontroller is functioning, we'll take a look at the signals it is producing with the oscilloscope. The "scope" has a lot more settings, so we'll take a second to go through them together. Once again, we have a variety of scopes so ask if something doesn't match up.
 
 `insert image of RP2040 feather with relevant pins for signals labeled here`
 
 Once your scope is setup, clip the alligator clip dangling off the side of the probe to the ground pin of the RP2040 and touch the tip of the probe to the pins indicated here. You should see some square waves with varying frequencies. Since this is all digital, all the voltages should be either 0V (ish) or 3.3V (ish) which correspond to a logic 0 and a logic 1.
+
+### Going forward
+Once you've had time to play around with the oscilloscope, we'll switch gears and start programming the RP2040!
