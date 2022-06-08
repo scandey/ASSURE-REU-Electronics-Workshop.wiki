@@ -1,1 +1,3 @@
 The RP2040 is a microcontroller by Raspberry Pi, famous for the one-board computers that run Linux. The RP2040 doesn't run Linux or anything fancy, it just runs the code you put in front of it. The specific board we're using is the RP2040 Feather board by Adafruit, which has the bonus of very strong support in CircuitPython. 
+
+We'll mostly be following the tutorial at <https://learn.adafruit.com/adafruit-feather-rp2040-pico/creating-and-editing-code>
