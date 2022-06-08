@@ -1,0 +1,1 @@
+We'll be using helium balloons to lift the RP2040, sensors, and battery up into the sky. Since we need to retrieve them to get the data later, we'll have a string attached.
