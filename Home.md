@@ -10,7 +10,7 @@ Over the next couple of hours we'll explore:
 ## Approximate Schedule
 
 ### 2:00pm - 2:50pm
-[[Intro document|Introduction to the workshop]]
+[[Background and introduction to tools| Background and tools]]
 
 - Introduction of workshop
 - Blinky on microcontroller
