@@ -19,7 +19,7 @@ Over the next couple of hours we'll explore:
 
 Bonus content: [[Protecting electronics|Protecting electronics at the lab]]
 
-### 3pm - 4:10pm: 
+### 3pm - 4:10pm
 [[Microcontroller guide|Getting started with RP2040]]
 
 - Introduction to microcontrollers, specifically RP2040
@@ -28,7 +28,7 @@ Bonus content: [[Protecting electronics|Protecting electronics at the lab]]
 - Description of flash memory on RP2040
 - Try out accelerometer sensor and print out data to show changes
 
-### 4:20pm - 5pm:
+### 4:20pm - 5pm
 [[Balloon experiment guide|Building the balloon experiment]]
 
 - Assemble balloon payloads, inflate balloons, mark string
