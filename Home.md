@@ -19,7 +19,7 @@ Over the next couple of hours we'll explore:
 
 Bonus content: [[Protecting electronics|Protecting electronics at the lab]]
 
-### 3pm - 4:10pm
+### 3:00pm - 4:10pm
 [[Microcontroller guide|Getting started with RP2040]]
 
 - Introduction to microcontrollers, specifically RP2040
