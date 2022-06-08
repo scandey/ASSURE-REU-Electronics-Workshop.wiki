@@ -47,6 +47,8 @@ Before we get too deep into CircuitPython though, I want to introduce the tools 
 
 While developing anything electronic, it is really handy to be able to debug it. In python, that involves print statements. Once we're talking about physical hardware though, we need additional tools. A digital multimeter can measure voltage, current, resistance, and diode drops, but today all we need is the instantaneous voltage measurement. An oscilloscope measures voltage over time, letting us look at how our microcontroller's signals change as a program executes.
 
+### Multimeter
+
 If we pretend there is an issue with the microcontroller we're going to use for our balloon, the first place to look is always "is it on". To check that, we'll measure the voltage between the USB input power pin and the ground pin using the multimeter. We'll then also plug in the battery and look at the voltage between the battery input power pin and the ground pin. 
 
 `insert image of RP2040 feather with relevant power pins labeled here`
@@ -54,6 +56,8 @@ If we pretend there is an issue with the microcontroller we're going to use for 
 Turn on your multimeter by pressing the power button if it exists or just turn the knob to indicate V with a straight line over it for DC voltage measuring. The black probe is the "common" which is compared to the red probe's voltage to get the voltage on the screen. We have a variety of multimeters at the lab, so the system for setting up the measurement may vary slightly.
 
 Gently touch the black probe to the GND pin on the RP2040 and touch the red probe to the USB pin. Hopefully, you should measure 5V on the multimeter. If that worked, go ahead and gently plug in the battery to the connector on the side of the RP2040 board (it only fits in one way). If you measure the BAT pin relative to the GND pin, you'll get something between 2V and 4V. That value will probably vary between pairs because each battery is slightly different. Also note that the voltage on the battery will increase as it charges via the USB cable. 
+
+### Oscilloscope
 
 ![Oscilloscope wide image](uploads/29d427cb93b2540878b85ac21c314b14/Picture1.jpg)![Oscilloscope focused image with labeled knobs](uploads/3907fdc438e4862386feb2c3b31e1d67/Picture2.png)
 
@@ -63,5 +67,5 @@ Once we are sure that the microcontroller is functioning, we'll take a look at t
 
 Once your scope is setup, clip the alligator clip dangling off the side of the probe to the ground pin of the RP2040 and touch the tip of the probe to the pins indicated here. You should see some square waves with varying frequencies. Since this is all digital, all the voltages should be either 0V (ish) or 3.3V (ish) which correspond to a logic 0 and a logic 1.
 
-### Going forward
+## Going forward
 Once you've had time to play around with the oscilloscope, we'll switch gears and start programming the RP2040!
