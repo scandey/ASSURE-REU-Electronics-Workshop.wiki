@@ -15,8 +15,8 @@ Flight is the fanciest, the stuff that will actually go to space. In general, if
 Engineering models do not go to space. These are test units for the flight hardware, sometimes using different components or older designs. We still worry about ESD, but we accept more risk with EMs/ETUs and the training required is more limited. Generally you should be wearing an ESD wrist-strap plugged into the bench you are working at before touching EM hardware. Gloves are not required. 
 
 
-### Ground systems equipment
-Ground systems equipment is all of the electronics needed to interact with our other hardware. Like EM hardware, wearing a wrist-strap is good, but additional precautions aren't needed.
+### Ground support equipment
+Ground support equipment is all of the electronics needed to interact with our other hardware. Like EM hardware, wearing a wrist-strap is good, but additional precautions aren't needed.
 
 
 ### What does this mean for us
